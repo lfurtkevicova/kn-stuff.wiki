@@ -1,7 +1,13 @@
+Vrstva | Názov súboru
+------------ | -------------
+KLADPAR | `kn_kladpar`
+UOV | `kn_uov`
+... | ...
+
+
+
 ### KLADPAR
 Hranice a cisla parciel registra C, symboly druhov pozemkov
-
-nazov vrstvy: kn_kladpar
 
 atributy:
  * o_id (integer)       - ID objektu vo VGI subore
