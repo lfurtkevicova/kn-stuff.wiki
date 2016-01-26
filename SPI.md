@@ -1,17 +1,138 @@
-Zdrojom popisnych udajov su subory FPU alebo DBF. Obsahuju popisne informacie viazuce sa na objekty Katastra.
+## Súbor popisných informácií (SPI) tvoria údaje o:
 
-### Dáta DBF
+* katastrálnych územiach
+* nehnuteľnostiach
+* pozemkoch
+* stavbách
+* rozostavaných stavbách
+* bytoch a nebytových priestoroch
+* rozostavaných bytoch a nebytových priestoroch
+* právach k nehnuteľnostiam
+* vlastníkoch a iných osobách oprávnených z práv k nehnuteľnostiam
+* zmenách v súbore popisných informácií
+*sídelných a nesídelných názvoch.
 
-* BP - byty + nebytové priestory
-* CS - stavby
-* EP - parcely registra "E"
-* LV - listy vlastníctva
-* PA - parcely registra "C"
-* PK - pôvodné katastrálne územie
-* PV - listiny
-* UZ - užívatelia, nájomníci, iné oprávnené osoby (**!!!** zrušené)
-* VL - vlastníci, správcovia, nájomníci, iné oprávnené osoby
-* ZZ - záznamy zmien
+Údaje sú usporiadané v 9 databázových súboroch (`*.dbf`):
+
+1. súbor parciel registra C - `pa000000.dbf`
+2. súbor parciel registra E - `ep000000.dbf`
+3. súbor stavieb - `cs000000.dbf`
+4. súbor bytových a nebytových priestorov - `bp000000.dbf`
+5. súbor vlastníkov - `vl000000.dbf`
+6. súbor užívateľov - `uz000000.dbf` (**!!!** zrušené ?)
+7. súbor právnych vzťahov - `pv000000.dbf`
+8. súbor listov vlastníctva - `lv000000.dbf`
+9. súbor pôvodných katastrálnych území - `pk000000.dbf`
+
+## Štruktúra súborov SPI - obsah:
+
+*Údaje o **katastrálnom území***
+- nutnou výberovou podmienkou je kód resp. názov katastrálneho územia, prípadne kód a názov vyššieho územného celku
+
+* kód a názov katastrálneho územia
+* kód a názov obce
+* kód a názov okresu
+* kód a názov kraja
+* výmeru katastrálneho územia
+* ďalšie identifikačné údaje
+
+
+
+*Údaje o pozemku evidovanom ako **parcela registra „C “*** 
+- nutnou výberovou podmienkou je kód resp. názov katastrálneho územia a parcelné číslo
+
+* parcelné číslo,
+* výmeru parcely,
+* kód druhu pozemku,
+* kód spôsobu využívania pozemku,
+* kód druhu chránenej nehnuteľnosti,
+* kód právneho vzťahu,
+* kód umiestnenia pozemku,
+* kód spoločnej nehnuteľnosti,
+* číslo listu vlastníctva,
+* ďalšie identifikačné údaje.
+
+*Údaje o pozemku evidovanom ako **parcela registra „E “***
+- nutnou výberovou podmienkou je kód resp. názov katastrálneho územia, parcelné číslo a kód pôvodného katastrálneho územia
+
+* parcelné číslo,
+* výmeru parcely,
+* kód druhu pozemku,
+* kód právneho vzťahu,
+* kód umiestnenia pozemku,
+* kód spoločnej nehnuteľnosti,
+* údaj o pôvodnom katastrálnom území,
+* číslo listu vlastníctva,
+* ďalšie identifikačné údaje.
+
+
+*Údaje o ***stavbe*** evidovanej v katastri* 
+- nutnou výberovou podmienkou je kód resp. názov katastrálneho územia a súpisné číslo stavby, prípadne parcelné číslo
+
+* súpisné číslo stavby, ak je ním stavba označená,
+* parcelné číslo pozemku, na ktorom je stavba postavená,
+* kód druhu chránenej nehnuteľnosti,
+* kód druhu stavby a opis stavby,
+* kód umiestnenia stavby,
+* číslo listu vlastníctva,
+* ďalšie identifikačné údaje.
+
+*Údaje o ***rozostavanej stavbe*** evidovanej v katastri*
+- nutnou výberovou podmienkou je kód resp. názov katastrálneho územia a parcelné číslo
+
+* parcelné číslo pozemku, na ktorom bude stavba postavená,
+* kód druhu stavby a opis stavby,
+* kód umiestnenia stavby,
+* číslo listu vlastníctva,
+* ďalšie identifikačné údaje.
+
+*Údaje o ***byte alebo nebytovom priestore**** 
+- nutnou výberovou podmienkou je kód resp. názov katastrálneho územia, číslo vchodu, číslo poschodia, číslo bytu, číslo nebytového priestoru, druh priestoru, súpisné číslo stavby
+
+* súpisné číslo stavby,
+* číslo vchodu,
+* číslo poschodia,
+* číslo bytu alebo nebytového priestoru,
+* kód druhu priestoru,
+* kód druhu nebytového priestoru,
+* podiel na spoločných častiach domu, spoločných zariadeniach domu, na príslušenstve a úpravu práv k pozemku alebo spoluvlastnícky podiel k pozemku alebo k priľahlému pozemku,
+* číslo listu vlastníctva,
+* poradové číslo vlastníka bytu alebo nebytového priestoru,
+* ďalšie identifikačné údaje.
+
+*Údaje o ***rozostavanom byte alebo rozostavanom nebytovom priestore**** 
+- nutnou výberovou podmienkou je kód resp. názov katastrálneho územia, číslo vchodu, číslo poschodia, číslo bytu, číslo nebytového priestoru, druh priestoru, súpisné číslo stavby, ak je ním stavba označená
+
+* súpisné číslo stavby, ak je ním stavba označená,
+* číslo vchodu,
+* číslo poschodia,
+* číslo bytu alebo nebytového priestoru,
+* kód druhu priestoru,
+* kód druhu nebytového priestoru,
+* podiel na spoločných častiach domu, spoločných zariadeniach domu, na príslušenstve a úpravu práv k pozemku alebo spoluvlastnícky podiel k pozemku alebo k priľahlému pozemku,
+* číslo listu vlastníctva,
+* poradové číslo vlastníka rozostavaného bytu alebo rozostavaného nebytového priestoru,
+* ďalšie identifikačné údaje
+
+*Údaje o ***právach k nehnuteľnostiam, bytom a nebytovým priestorom,rozostavaným bytom a rozostavaným nebytovým priestorom****
+- nutnou výberovou podmienkou je kód resp. názov katastrálneho územia, číslo listu
+vlastníctva, prípadne poradové číslo vlastníka
+
+* číslo listu vlastníctva,
+* poradové číslo vlastníka,
+* označenie práva k nehnuteľnosti alebo skutočnosti súvisiace s nehnuteľnosťou,
+* ďalšie identifikačné údaje.
+
+*Pri údajoch o ***vlastníkovi*** alebo inej oprávnenej osobe sa eviduje
+- nutnou výberovou podmienkou je kód resp. názov katastrálneho územia, meno, priezvisko,
+prípadne rodné priezvisko alebo názov vlastníka nehnuteľnosti alebo inej oprávnenej osoby,
+dátum narodenia, rodné číslo alebo identifikačné číslo organizácie
+
+* číslo listu vlastníctva,
+* poradové číslo vlastníka,
+* kód účastníka právneho vzťahu,
+* spoluvlastnícky podiel,
+* ďalšie identifikačné údaje.
 
 ### KN
  * CDE - casti listu vlastnictva 
