@@ -1,8 +1,8 @@
 ## Import dát do PostGIS
 
-Dáta získané konverziou je možné importovať do PostGIS z vytvorených SQL súborov - adresár *<hlavny-adresar>/sql*. Predpokladá sa, že už existuje **user**, napr. *ludka*, t.j. rovnako ako názov PC.
+Dáta získané konverziou je možné importovať do PostGIS z vytvorených SQL súborov - adresár `<hlavny-adresar>/sql`. Predpokladá sa, že už existuje **user**, napr. *ludka* - najlepšie rovnaký ako názov PC, potom nechce heslo :)
 
-* prihlásenie do databázy *postgres*, výpis zoznamu databáz a vytvorenie databázy *kataster*, prepnutie sa do novej databázy
+* prihlásenie do databázy `postgres`, výpis zoznamu databáz a vytvorenie databázy *kataster*, prepnutie sa do novej databázy
 
 ```sql
 $ psql postgres
@@ -11,7 +11,7 @@ createdb kataster;
 \connect kataster;
 ```
 
-* vytvorenie geodatabázy z databázy *kataster*, rozšírenie pre topologické vektorové dáta, upgrade na vyššiu verziu PostGIS, pridanie vlastného súradnicového systému do tabuľky *spatial_ref_sys*, napr. 5514
+* vytvorenie geodatabázy z databázy `kataster`, rozšírenie pre topologické vektorové dáta, upgrade na vyššiu verziu PostGIS, pridanie vlastného súradnicového systému do tabuľky `spatial_ref_sys`, napr. 5514
 
 ```sql
 CREATE EXTENSION postgis;
@@ -23,7 +23,7 @@ $ wget http://epsg.io/5514.sql
 $ psql -f 5514.sql kataster
 ```
 
-* spustenie skriptu *kt-vytvor_db*, ktorý vytvorí schému *kataster*; pridanie dát z `*.sql` súborov `popisne_udaje.sql` a `graficke_udaje.sql`
+* spustenie skriptu `kt-vytvor_db`, ktorý vytvorí schému `kataster`; pridanie dát z `*.sql` súborov `popisne_udaje.sql` a `graficke_udaje.sql`
 
 ```sh
 $ psql kataster;

@@ -1,8 +1,8 @@
 ## Nasadenie
 
-### Vytvorenie Python *virtualenv* 
+### Vytvorenie Python `venv` 
 
-**virtualenv** - virtuálne prostredie v podobe fyzického adresára, ktorý obsahuje unix-ovú štruktúru s binárkami, atď.
+*venv* - virtuálne prostredie v podobe fyzického adresára, ktorý obsahuje unix-ovú štruktúru s binárkami, atď.
 
 ```sh
 $ virtualenv --system-site-packages $HOME/venvs/kataster-import
