@@ -1,6 +1,6 @@
 ## Nasadenie
 
-1. Vytvorenie Python *virtualenv* 
+### Vytvorenie Python *virtualenv* 
 
 **virtualenv** - virtuálne prostredie v podobe fyzického adresára, ktorý obsahuje unix-ovú štruktúru s binárkami, atď.
 
@@ -9,7 +9,7 @@ $ virtualenv --system-site-packages $HOME/venvs/kataster-import
 $ source $HOME/venvs/kataster-import/bin/activate
 ```
 
-2. Inštalácia pomocou `setup.py`
+### Inštalácia pomocou `setup.py`
 
 ```sh
 $ git clone https://github.com/imincik/kataster-import.git
