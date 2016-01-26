@@ -115,7 +115,7 @@ Iné:
     * kresliaci kľúč línie; línie musia mať `K` uvedenú na prvom bode; všetky nasledujúce spojenia preberajú túto hodnotu atribútu; pokial je na bode uvedená nová hodnota atributu `K`, je potrebné líniu na tomto bode ukončiť a začať ďalšiu líniu s novou hodnotou `K`
 * stav_k (timestamp with timezone)
     * dátum a čas aktuálnosti údajov
-* súbor (string)
+* subor (string)
     * názov súboru
 * geom (LINESTRING)
 
@@ -140,58 +140,87 @@ Iné:
 
 *LINIE*, súbor `kn_linie`
 
- * o_id (integer)       - ID objektu vo VGI subore
- * ku (integer)         - cislo katastralneho uzemia
- * g_k (integer)        - kresliaci kluc linie. Linie musia mat K uvedenu na prvom bode. Vsetky nasledujuce spojenia preberaju
-                          tuto hodnotu atributu. Pokial je na bode uvedena nova hodnota atributu K, je potrebne liniu
-                          na tomto bode ukoncit a zacat dalsiu liniu s novou hodnotou K.
- * stav_k (timestamp with timezone) - datum a cas aktualnosti udajov
- * subor (string)       - nazov suboru
- * geom (LINESTRING)
+* o_id (integer)
+    * ID objektu vo VGI subore
+* ku (integer)
+    * cislo katastralneho uzemia
+* g_k (integer)
+    * kresliaci kľúč línie; línie musia mať `K` uvedenú na prvom bode; všetky nasledujúce spojenia preberajú túto hodnotu atribútu; pokial je na bode uvedená nová hodnota atributu `K`, je potrebné líniu na tomto bode ukončiť a začať ďalšiu líniu s novou hodnotou `K`
+* stav_k (timestamp with timezone)
+    * dátum a čas aktuálnosti údajov
+* subor (string)
+    * názov súboru
+* geom (LINESTRING)
 
 *ZNACKY*, súbor `kn_znacky`
 
- * o_id (integer)       - ID objektu vo VGI subore
- * ku (integer)         - cislo katastralneho uzemia
- * g_s (integer)        - kod znacky (hodnota atributu S vo VGI)
- * g_u (real)           - uhol stocenia znacky
- * g_m (real)           - mierka zmensenia znacky
- * stav_k (timestamp with timezone) - datum a cas aktualnosti udajov
- * subor (string)       - nazov suboru
- * geom (POINT)
+* o_id (integer)
+    * ID objektu vo VGI subore
+* ku (integer)
+    * cislo katastralneho uzemia
+* g_s (integer)
+    * kod znacky (hodnota atributu S vo VGI)
+* g_u (real)
+    * uhol stocenia znacky
+* g_m (real)
+    * mierka zmensenia znacky
+* stav_k (timestamp with timezone)
+    * datum a cas aktualnosti udajov
+* subor (string)
+    * nazov suboru
+* geom (POINT)
 
 
-*POPIS*, súbor `kn_popisy`
+<u>POPIS</u>, súbor `kn_popisy`
 
- * o_id (integer)       - ID objektu vo VGI subore
- * ku (integer)         - cislo katastralneho uzemia
- * text (string)        - text
- * g_k (integer)        - kresliaci kluc textu
- * g_u (real)           - uhol stocenia textu
- * g_h (real)           - vyska pisma textu v mm pre mierku uvedenu vo vete rozsahu vykresu
- * g_f (integer)        - typ fontu
- * g_d (integer)        - vztazny bod textu
- * stav_k (timestamp with timezone) - datum a cas aktualnosti udajov
- * subor (string)       - nazov suboru
- * geom (POINT)
+* o_id (integer)
+    * ID objektu vo VGI subore
+* ku (integer)
+    * cislo katastralneho uzemia
+* text (string)
+    * text
+* g_k (integer)
+    * kresliaci kluc textu
+* g_u (real)
+    * uhol stocenia textu
+* g_h (real)
+    * vyska pisma textu v mm pre mierku uvedenu vo vete rozsahu vykresu
+* g_f (integer)
+    * typ fontu
+* g_d (integer)
+    * vztazny bod textu
+* stav_k (timestamp with timezone)
+    * datum a cas aktualnosti udajov
+* subor (string)
+    * nazov suboru
+* geom (POINT)
 
 
-*ZUOB*, súbor `kn_zuob`
+<u>ZUOB</u>, súbor `kn_zuob`
 
- * o_id (integer)       - ID objektu vo VGI subore
- * ku (integer)         - cislo katastralneho uzemia
- * stav_k (timestamp with timezone) - datum a cas aktualnosti udajov
- * subor (string)       - nazov suboru
- * geom (MULTIPOLYGON)
+* o_id (integer)
+    * ID objektu vo VGI subore
+* ku (integer)
+    * cislo katastralneho uzemia
+* stav_k (timestamp with timezone)
+    * datum a cas aktualnosti udajov
+* subor (string)
+    * nazov suboru
+* geom (MULTIPOLYGON)
 
 
-*BPEJ*, súbor `kn_bpej`
+<u>BPEJ</u>, súbor `kn_bpej`
 
- * o_id (integer)       - ID objektu vo VGI subore
- * ku (integer)         - cislo katastralneho uzemia
- * bj (string)          - bonitna jednotka
- * stav_k (timestamp with timezone) - datum a cas aktualnosti udajov
- * subor (string)       - nazov suboru
- * geom (MULTIPOLYGON)
+* o_id (integer)
+    * ID objektu vo VGI subore
+* ku (integer)
+    * cislo katastralneho uzemia
+* bj (string)
+    * bonitna jednotka
+* stav_k (timestamp with timezone)
+    * datum a cas aktualnosti udajov
+* subor (string)
+    * nazov suboru
+* geom (MULTIPOLYGON)
 
 <sup>**jedinečný identifikátor parcely** - formát KKKKKKCCAAAAABBBD; KKKKKK je kód katastrálneho územia, CC je číslo pôvodného územia - u parciel registra C vždy `00`, AAAAA je kmeňové číslo parcely, BBB je podlomenie parcely, D je diel parcely; číslo s menším počtom cifier je zľava doplnené nulami</sup>
