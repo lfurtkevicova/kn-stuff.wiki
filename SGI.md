@@ -8,7 +8,7 @@
 * údaje o spojení lomových bodov
 * ďalšia geodetická dokumentácia.
 
-*Katastrálna mapa* je polohopisná mapa veľkej mierky, ktorá zobrazuje všetky nehnuteľnosti a katastrálne územia evidované v katastri; pozemky sa v katastrálnej mape zobrazujú priemetom svojich hraníc do zobrazovacej roviny a označujú sa parcelnými číslami a spravidla značkami druhov pozemkov. Jedná sa o parcely registra `C`; vektorová katastrálna mapa obsahuje vrstvy:
+<u>Katastrálna mapa</u> je polohopisná mapa veľkej mierky, ktorá zobrazuje všetky nehnuteľnosti a katastrálne územia evidované v katastri; pozemky sa v katastrálnej mape zobrazujú priemetom svojich hraníc do zobrazovacej roviny a označujú sa parcelnými číslami a spravidla značkami druhov pozemkov. Jedná sa o parcely registra `C`; vektorová katastrálna mapa obsahuje vrstvy:
 
 * **KATUZ** - hranica katastrálneho územia
 * **ZUOB** - hranica zastavaného územia obce
@@ -26,7 +26,7 @@ Iné:
 * **POLYGON** - body podrobného polohového bodového poľa                     
 * **BPEJ** - hranice areálov bonitovaných pôdno-ekologických jednotiek
 
-*Mapa určeného operátu* je mapa veľkej mierky, ktorá zobrazuje hranice pôvodných pozemkov evidované v katastri nehnuteľností ako parcely registra `E`; jedná sa o pozemky, ktoré nie sú v teréne zreteľné a ktoré sú spravidla zlúčené do väčších celkov; vektorová mapa určeného operátu obsahuje vrstvu 
+<u>Mapa určeného operátu</u> je mapa veľkej mierky, ktorá zobrazuje hranice pôvodných pozemkov evidované v katastri nehnuteľností ako parcely registra `E`; jedná sa o pozemky, ktoré nie sú v teréne zreteľné a ktoré sú spravidla zlúčené do väčších celkov; vektorová mapa určeného operátu obsahuje vrstvu 
 
 * **UOV** - hranice a čísla parciel registra E
 
@@ -165,9 +165,9 @@ Iné:
 * g_m (real)
     * mierka zmensenia znacky
 * stav_k (timestamp with timezone)
-    * datum a cas aktualnosti udajov
+    * dátum a čas aktuálnosti údajov
 * subor (string)
-    * nazov suboru
+    * názov súboru
 * geom (POINT)
 
 
@@ -190,9 +190,9 @@ Iné:
 * g_d (integer)
     * vztazny bod textu
 * stav_k (timestamp with timezone)
-    * datum a cas aktualnosti udajov
+    * dátum a čas aktuálnosti údajov
 * subor (string)
-    * nazov suboru
+    * názov súboru
 * geom (POINT)
 
 
@@ -203,9 +203,9 @@ Iné:
 * ku (integer)
     * cislo katastralneho uzemia
 * stav_k (timestamp with timezone)
-    * datum a cas aktualnosti udajov
+    * dátum a čas aktuálnosti údajov
 * subor (string)
-    * nazov suboru
+    * názov súboru
 * geom (MULTIPOLYGON)
 
 
@@ -216,11 +216,11 @@ Iné:
 * ku (integer)
     * cislo katastralneho uzemia
 * bj (string)
-    * bonitna jednotka
+    * bonitná jednotka
 * stav_k (timestamp with timezone)
-    * datum a cas aktualnosti udajov
+    * dátum a čas aktuálnosti údajov
 * subor (string)
-    * nazov suboru
+    * názov súboru
 * geom (MULTIPOLYGON)
 
 <sup>**jedinečný identifikátor parcely** - formát KKKKKKCCAAAAABBBD; KKKKKK je kód katastrálneho územia, CC je číslo pôvodného územia - u parciel registra C vždy `00`, AAAAA je kmeňové číslo parcely, BBB je podlomenie parcely, D je diel parcely; číslo s menším počtom cifier je zľava doplnené nulami</sup>
