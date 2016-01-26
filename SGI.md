@@ -1,15 +1,39 @@
-Vrstva | Názov súboru
------------- | -------------
-KLADPAR | `kn_kladpar`
-UOV | `kn_uov`
-... | ...
+## Súbor geodetických informácií SGI tvoria:
 
+* katastrálne mapy
+* mapy určeného operátu
+* geometrické plány
+* záznamy podrobného merania zmien
+* zoznamy súradníc
+* údaje o spojení lomových bodov
+* ďalšia geodetická dokumentácia.
 
+*Katastrálna mapa* je polohopisná mapa veľkej mierky, ktorá zobrazuje všetky nehnuteľnosti a katastrálne územia evidované v katastri; pozemky sa v katastrálnej mape zobrazujú priemetom svojich hraníc do zobrazovacej roviny a označujú sa parcelnými číslami a spravidla značkami druhov pozemkov. Jedná sa o parcely registra `C`; vektorová katastrálna mapa obsahuje vrstvy
 
-### KLADPAR
-Hranice a cisla parciel registra C, symboly druhov pozemkov
+* **KATUZ** - hranica katastrálneho územia
+* **ZUOB** - hranica zastavaného územia obce
+* **KLADPAR** - hranice a čísla parciel registra C, symboly druhov pozemkov
+* **ZAPPAR** - hranica druhov pozemkov, ktoré nie sú v KLADPAR
+* **ZNACKY** - mapové značky okrem značiek druhov pozemkov
+* **LINIE** - ďalšie prvky polohopisu (inžinierske siete, hranica CHKO ...)
+* **POPIS** - sídelné a nesídelné názvy
+* **TARCHY** - hranica vecného bremena
+* **OBVODOKO** - hranica obvodu obnovy katastrálneho operátu
+* **OBVODPPU** - hranica obvodu projektu pozemkových úprav
 
-atributy:
+Iné:
+
+* **POLYGON** - body podrobného polohového bodového poľa                     
+* **BPEJ** - hranice areálov bonitovaných pôdno-ekologických jednotiek
+
+*Mapa určeného operátu* je mapa veľkej mierky, ktorá zobrazuje hranice pôvodných pozemkov evidované v katastri nehnuteľností ako parcely registra `E`; jedná sa o pozemky, ktoré nie sú v teréne zreteľné a ktoré sú spravidla zlúčené do väčších celkov; vektorová mapa určeného operátu obsahuje vrstvu 
+
+* **UOV** - hranice a čísla parciel registra E
+
+### ATRIBÚTY
+
+*KLADPAR*, súbor `kn_kladpar`
+
  * o_id (integer)       - ID objektu vo VGI subore
  * ku (integer)         - cislo katastralneho uzemia
  * parckey (string)     - jedinecny identifikator parcely
@@ -30,12 +54,8 @@ atributy:
  * geom (MULTIPOLYGON)
 
 
-### UOV
-Hranice a cisla parciel registra E
+*UOV*, súbor `kn_uov`
 
-nazov vrstvy: kn_uov
-
-atributy:
  * o_id (integer)       - ID objektu vo VGI subore
  * parckey (string)     - jedinecny identifikator parcely
  * ku (integer)         - cislo katastralneho uzemia
@@ -51,12 +71,8 @@ atributy:
  * geom (MULTIPOLYGON)
 
 
-### ZAPPAR
-Hranica druhov pozemkov, ktore nie su v KLADPAR
+*ZAPPAR*, súbor `kn_zappar`
 
-nazov vrstvy: kn_zappar
-
-atributy:
  * o_id (integer)       - ID objektu vo VGI subore
  * ku (integer)         - cislo katastralneho uzemia
  * g_k (integer)        - kresliaci kluc linie. Linie musia mat K uvedenu na prvom bode. Vsetky nasledujuce spojenia preberaju
@@ -67,12 +83,8 @@ atributy:
  * geom (LINESTRING)
 
 
-### KATUZ
-Hranica katastralneho uzemia
+*KATUZ*, súbor `kn_katuz`
 
-nazov vrstvy: kn_katuz
-
-atributy:
  * o_id (integer)       - ID objektu vo VGI subore
  * ku (integer)         - cislo katastralneho uzemia
  * ku_cislo (integer)   - cislo katastralneho uzemia KU
@@ -85,12 +97,8 @@ atributy:
  * geom (LINESTRING)
 
 
-### LINIE
-Dalsie prvky polohopisu (inzinierske siete, hranica CHKO ...)
+*LINIE*, súbor `kn_linie`
 
-nazov vrstvy: kn_linie
-
-atributy:
  * o_id (integer)       - ID objektu vo VGI subore
  * ku (integer)         - cislo katastralneho uzemia
  * g_k (integer)        - kresliaci kluc linie. Linie musia mat K uvedenu na prvom bode. Vsetky nasledujuce spojenia preberaju
@@ -100,13 +108,8 @@ atributy:
  * subor (string)       - nazov suboru
  * geom (LINESTRING)
 
+*ZNACKY*, súbor `kn_znacky`
 
-### ZNACKY
-Mapove znacky okrem znaciek druhov pozemkov
-
-nazov vrstvy: kn_znacky
-
-atributy:
  * o_id (integer)       - ID objektu vo VGI subore
  * ku (integer)         - cislo katastralneho uzemia
  * g_s (integer)        - kod znacky (hodnota atributu S vo VGI)
@@ -117,12 +120,8 @@ atributy:
  * geom (POINT)
 
 
-### POPIS
-Sidelne a nesidelne nazvy
+*POPIS*, súbor `kn_popisy`
 
-nazov vrstvy: kn_popisy
-
-atributy:
  * o_id (integer)       - ID objektu vo VGI subore
  * ku (integer)         - cislo katastralneho uzemia
  * text (string)        - text
@@ -136,12 +135,8 @@ atributy:
  * geom (POINT)
 
 
-### ZUOB
-Hranica zastavaneho uzemia obce
+*ZUOB*, súbor `kn_zuob`
 
-nazov vrstvy: kn_zuob
-
-atributy:
  * o_id (integer)       - ID objektu vo VGI subore
  * ku (integer)         - cislo katastralneho uzemia
  * stav_k (timestamp with timezone) - datum a cas aktualnosti udajov
@@ -149,12 +144,8 @@ atributy:
  * geom (MULTIPOLYGON)
 
 
-### BPEJ
-Hranice arealov bonitovanych podno-ekologickych jednotiek
+*BPEJ*, súbor `kn_bpej`
 
-nazov vrstvy: kn_bpej
-
-atributy:
  * o_id (integer)       - ID objektu vo VGI subore
  * ku (integer)         - cislo katastralneho uzemia
  * bj (string)          - bonitna jednotka
@@ -163,13 +154,15 @@ atributy:
  * geom (MULTIPOLYGON)
 
 
-## parckey
-format: KKKKKKCCAAAAABBBD
+**parckey**, formát KKKKKKCCAAAAABBBD
+
  * KKKKKK               - kod katastralneho uzemia
  * CC                   - cislo povodneho uzemia (u parciel registra C vzdy 00)
  * AAAAA                - kmenove cislo parcely
  * BBB                  - podlomenie parcely
  * D                    - diel parcely
 
-cislo s nizsim poctom cifier je zlava doplnene nulami
+<sub>
+-číslo s menším počtom cifier je zľava doplnené nulami
+</sub>
 
