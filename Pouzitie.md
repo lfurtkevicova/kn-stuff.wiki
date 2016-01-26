@@ -1,4 +1,4 @@
 ## Použitie
 
-* [Konverzia všetkých dát](wiki/Konverzia-vsetkych-dat)
-* [Import dát do PostGIS](wiki/Import-dat-do-PostGIS)
+* [Konverzia všetkých dát](https://github.com/lfurtkevicova/kn-stuff/wiki/Konverzia-vsetkych-dat)
+* [Import dát do PostGIS](https://github.com/lfurtkevicova/kn-stuff/wiki/Import-dat-do-PostGIS)
