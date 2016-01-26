@@ -74,7 +74,7 @@ Iné:
 * podlomenie (integer) 
     * podlomenie parcely
 * t (string)
-    * umiestnenia čísel parciel v tvare `Y;X;H;U`, kde `Y` a `X` sú súradnice referenčného bodu textu, `H` je výška písma v mm pre mierku uvedenú vo vete rozsahu výkresu, `U` je uhol stočenia textu, 
+    * umiestnenia čísel parciel v tvare `Y;X;H;U`, kde `Y` a `X` sú súradnice referenčného bodu textu, `H` je výška písma v mm pre mierku uvedenú vo vete rozsahu výkresu, `U` je uhol stočenia textu 
 * g_s (string)         
     * umiestnenie symbolov spolu s ich atribútmi v tvare `Y;X;H;U;M`, kde `Y` a `X` sú súradnice symbolu, S je kód symbolu, `U` je uhol stočenia symbolu, `M` je mierka zmenšenia symbolu
 * stav_k (timestamp with timezone) 
@@ -83,47 +83,59 @@ Iné:
     * názov súboru
 * geom (MULTIPOLYGON)
  
-*UOV*, súbor `kn_uov`
+<u>UOV</u>, súbor `kn_uov`
 
- * o_id (integer)       - ID objektu vo VGI subore
- * parckey (string)     - jedinecny identifikator parcely
- * ku (integer)         - cislo katastralneho uzemia
- * parcela (string)     - lomene cislo parcely
- * kmen (integer)       - kmenove cislo parcely
- * podlomenie (integer) - podlomenie parcely
- * t (string)           - umiestnenia cisiel parciel v tvare Y;X;H;U|X;Y;H;U|..., kde:
-                          * Y a X su suradnice referencneho bodu textu
-                          * H je vyska pisma textu v mm pre mierku uvedenu vo vete rozsahu vykresu
-                          * U je uhol stocenia textu
- * stav_k (timestamp with timezone) - datum a cas aktualnosti udajov
- * subor (string)       - nazov suboru
- * geom (MULTIPOLYGON)
+* o_id (integer)       
+    * ID objektu vo VGI súbore
+* parckey (string)
+    * jedinečný identifikátor parcely
+* ku (integer)         
+    * číslo katastrálneho územia
+* parcela (string)
+    * lomené číslo parcely
+* kmen (integer)
+    * kmeňové číslo parcely
+* podlomenie (integer)
+    * podlomenie parcely
+* t (string)
+    * umiestnenia čísel parciel v tvare `Y;X;H;U`, kde `Y` a `X` sú súradnice referenčného bodu textu, `H` je výška písma v mm pre mierku uvedenú vo vete rozsahu výkresu, `U` je uhol stočenia textu 
+* stav_k (timestamp with timezone)
+    * dátum a čas aktuálnosti údajov
+* subor (string)
+    * názov súboru
+* geom (MULTIPOLYGON)
 
+<u>ZAPPAR</u>, súbor `kn_zappar`
 
-*ZAPPAR*, súbor `kn_zappar`
+* o_id (integer)       
+    * ID objektu vo VGI súbore
+* ku (integer)
+    * číslo katastrálneho územia
+* g_k (integer)
+    * kresliaci kľúč línie; línie musia mať `K` uvedenú na prvom bode; všetky nasledujúce spojenia preberajú túto hodnotu atribútu; pokial je na bode uvedená nová hodnota atributu `K`, je potrebné líniu na tomto bode ukončiť a začať ďalšiu líniu s novou hodnotou `K`
+* stav_k (timestamp with timezone)
+    * dátum a čas aktuálnosti údajov
+* súbor (string)
+    * názov súboru
+* geom (LINESTRING)
 
- * o_id (integer)       - ID objektu vo VGI subore
- * ku (integer)         - cislo katastralneho uzemia
- * g_k (integer)        - kresliaci kluc linie. Linie musia mat K uvedenu na prvom bode. Vsetky nasledujuce spojenia preberaju
-                          tuto hodnotu atributu. Pokial je na bode uvedena nova hodnota atributu K, je potrebne liniu
-                          na tomto bode ukoncit a zacat dalsiu liniu s novou hodnotou K.
- * stav_k (timestamp with timezone) - datum a cas aktualnosti udajov
- * subor (string)       - nazov suboru
- * geom (LINESTRING)
+<u>KATUZ</u>, súbor `kn_katuz`
 
-
-*KATUZ*, súbor `kn_katuz`
-
- * o_id (integer)       - ID objektu vo VGI subore
- * ku (integer)         - cislo katastralneho uzemia
- * ku_cislo (integer)   - cislo katastralneho uzemia KU
- * ku_nazov (string)    - nazov susedneho kat. uzemia HKU
- * g_k (integer)        - kresliaci kluc linie. Linie musia mat K uvedenu na prvom bode. Vsetky nasledujuce spojenia preberaju
-                          tuto hodnotu atributu. Pokial je na bode uvedena nova hodnota atributu K, je potrebne liniu
-                          na tomto bode ukoncit a zacat dalsiu liniu s novou hodnotou K.
- * stav_k (timestamp with timezone) - datum a cas aktualnosti udajov
- * subor (string)       - nazov suboru
- * geom (LINESTRING)
+* o_id (integer)
+    * ID objektu vo VGI súbore
+* ku (integer)
+    * číslo katastrálneho územia
+* ku_cislo (integer)
+    * číslo katastrálneho územia KU
+* ku_nazov (string)
+    * názov susedného katastrálneho územia HKU
+* g_k (integer)
+    * kresliaci kľúč línie; línie musia mať `K` uvedenú na prvom bode; všetky nasledujúce spojenia preberajú túto hodnotu atribútu; pokial je na bode uvedená nová hodnota atributu `K`, je potrebné líniu na tomto bode ukončiť a začať ďalšiu líniu s novou hodnotou `K`
+* stav_k (timestamp with timezone)
+    * dátum a čas aktuálnosti údajov
+* subor (string)
+    * názov súboru
+* geom (LINESTRING)
 
 
 *LINIE*, súbor `kn_linie`
