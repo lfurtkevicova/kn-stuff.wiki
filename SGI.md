@@ -59,28 +59,30 @@ Iné:
 
 ### ATRIBÚTY
 
-*KLADPAR*, súbor `kn_kladpar`
+<u>KLADPAR</u>, súbor `kn_kladpar`
 
- * o_id (integer)       - ID objektu vo VGI subore
- * ku (integer)         - cislo katastralneho uzemia
- * parckey (string)     - jedinecny identifikator parcely
- * parcela (string)     - lomene cislo parcely
- * kmen (integer)       - kmenove cislo parcely
- * podlomenie (integer) - podlomenie parcely
- * t (string)           - umiestnenia cisiel parciel v tvare Y;X;H;U|X;Y;H;U|..., kde:
-                          * Y a X su suradnice referencneho bodu textu
-                          * H je vyska pisma v mm pre mierku uvedenu vo vete rozsahu vykresu
-                          * U je uhol stocenia textu
- * g_s (string)         - umiestnenie symbolov spolu s ich atributmi v tvare Y;X;S;U;M|X;Y;S;U;M|..., kde:
-                          * Y a X su suradnice symbolu
-                          * S je kod symbolu
-                          * U je uhol stocenia symbolu
-                          * M je mierka zmensenia symbolu
- * stav_k (timestamp with timezone) - datum a cas aktualnosti udajov
- * subor (string)       - nazov suboru
- * geom (MULTIPOLYGON)
-
-
+* o_id (integer)       
+    * ID objektu vo VGI súbore
+* ku (integer)         
+    * číslo katastrálneho uzemia
+* parckey (string)     
+    * jedinečný identifikátor parcely
+* parcela (string)     
+    * lomené číslo parcely
+* kmen (integer)       
+    * kmeňové číslo parcely
+* podlomenie (integer) 
+    * podlomenie parcely
+* t (string)
+    * umiestnenia čísel parciel v tvare `Y;X;H;U`, kde `Y` a `X` sú súradnice referenčného bodu textu, `H` je výška písma v mm pre mierku uvedenú vo vete rozsahu výkresu, `U` je uhol stočenia textu, 
+* g_s (string)         
+    * umiestnenie symbolov spolu s ich atribútmi v tvare `Y;X;H;U;M`, kde `Y` a `X` sú súradnice symbolu, S je kód symbolu, `U` je uhol stočenia symbolu, `M` je mierka zmenšenia symbolu
+* stav_k (timestamp with timezone) 
+    * dátum a čas aktuálnosti údajov
+* subor (string) 
+    * názov súboru
+* geom (MULTIPOLYGON)
+ 
 *UOV*, súbor `kn_uov`
 
  * o_id (integer)       - ID objektu vo VGI subore
@@ -180,16 +182,4 @@ Iné:
  * subor (string)       - nazov suboru
  * geom (MULTIPOLYGON)
 
-
-**parckey**, formát KKKKKKCCAAAAABBBD
-
- * KKKKKK               - kod katastralneho uzemia
- * CC                   - cislo povodneho uzemia (u parciel registra C vzdy 00)
- * AAAAA                - kmenove cislo parcely
- * BBB                  - podlomenie parcely
- * D                    - diel parcely
-
-<sub>
--číslo s menším počtom cifier je zľava doplnené nulami
-</sub>
-
+<sup>**jedinečný identifikátor parcely** - formát KKKKKKCCAAAAABBBD; KKKKKK je kód katastrálneho územia, CC je číslo pôvodného územia - u parciel registra C vždy `00`, AAAAA je kmeňové číslo parcely, BBB je podlomenie parcely, D je diel parcely; číslo s menším počtom cifier je zľava doplnené nulami</sup>
