@@ -1,7 +1,7 @@
 _Dokumentácia k nástroju na konverziu a import grafických a popisných katastrálnych dát Slovenskej republiky do GIS_
 
 * [Nasadenie](wiki/Nasadenie) - postup pri nasadení, inštalácii nástroja
-* [Požiadavky](wiki/Vstupné-data) - požiadavky na uloženie vstupných dát
+* [Požiadavky](wiki/Vstupné-dáta) - požiadavky na uloženie vstupných dát
 * [Použitie](wiki/Použitie) - návod na použitie nástroja
 * [Vysvetlivky ku grafickým dátam KN](wiki/SGI)
 * [Vysvetlivky k popisným dátam KN](wiki/SPI)
