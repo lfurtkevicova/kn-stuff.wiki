@@ -30,6 +30,33 @@ Iné:
 
 * **UOV** - hranice a čísla parciel registra E
 
+### Štruktúra výmenného formátu súborov geodetických informácií KN – VGI
+
+```
+&V KN804096 YX CM 0 0 3                                  hlavička súboru s názvom
+&R 571884.67 1277199.11 576257.45 1281804.58 1000        rozsah výkresu (na území SR)
+&B KVALITA=2                                             kód kvality mapy
+&B POPIS=VKMc                                            číselná VKM
+&B MIERKA=1000                                           mierka mapovania
+&B ROZSAH=C                                              pokrytie územia (celé k.ú.)
+&B VYHLAS=1.6.2013                                       dátum vyhlásenia platnosti
+&B EXPORT=1                                              povolený export na katastrálny portál
+&B MAPA=KN                                               mapa KN
+&B AKTUAL=18.03.2014 09:33:49                            dátum a čas poslednej aktualizácie
+&O KLADPAR 1                                             veta objektu (názov vrstvy a č.objektu)
+&A PARCIS=5174.000                                       atribút objektu
+&L P 575799.89 1277411.84 B=160001 C=321 K=1             veta líniového prvku, typ spojenia, súradnice a číslo 1. bodu, kresliaci kľúč                                                        
+   L 575793.58 1277432.11 C=405                          súradnice ďalšieho bodu línie
+...
+&T 575793.91 1277466.80 '5174' D=5 F=1 H=1.6 K=1         veta textového prvku, súradnice referenčného bodu, text, font, výška textu
+&L P 575793.56 1277463.72 K=1 S=42                       veta líniového prvku s izolovaným bodom – symbol druhu pozemku
+&O ZAPPAR 3
+&L P 575826.50 1277511.16 B=160001 C=694 K=60
+   L 575821.98 1277505.70 C=685 K=1
+...
+&K
+```
+
 ### ATRIBÚTY
 
 *KLADPAR*, súbor `kn_kladpar`
