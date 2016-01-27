@@ -16,9 +16,9 @@ Užitočné linky:
 * [Usmernenie](http://www.skgeodesy.sk/files/slovensky/ugkk/kataster-nehnutelnosti/technicke-predpisy-ine-akty-riadenia/usm_ugkk-sr_13_2013.pdf) Úradu geodézie, kartografie a katastra Slovenskej republiky z 23. 04. 2013, ktorým sa ustanovuje používanie mapových značiek v mape katastra, v súbore prevzatých meraní a v operáte geometrického plánu (značkový kľúč)
 * [Automatizované poskytovanie informácií](http://www.skgeodesy.sk/files/slovensky/ugkk/kataster-nehnutelnosti/aktuality/berg_vasek_tlac.pdf) z katastrálneho operátu oprávneným vykonávať geodetické a kartografické činnosti a zabezpečenie rutinnej prevádzky informačných systémov rezortu na softvérovej úrovni
 
-<p style="text-align: center;"><a href="http://www.skgeodesy.sk/images/css/banner-01.png"><img class="aligncenter wp-image-765" src="http://www.skgeodesy.sk/images/css/banner-01.png" alt="x" width="170" /></a><em><p style="text-align: center;">www.skgeodesy.sk</p></em></p>
+<p style="text-align: center;"><a href="http://www.skgeodesy.sk/images/css/banner-01.png"><img class="aligncenter wp-image-765" src="http://www.skgeodesy.sk/images/css/banner-01.png" alt="x" width="100" /></a><em><p style="text-align: center;">www.skgeodesy.sk</p></em></p>
 
-#### Dáta z katastra pre konkrétne katastrálne územie:
+#### Dáta z katastra pre konkrétne katastrálne územie (príklad):
 
 * SPI000000
     * `BP000000.dbf`
@@ -32,8 +32,8 @@ Užitočné linky:
     * `VL000000.log`
 * VGI000000
     * `BJ000000.vgi`
-    * `KN000000_1_1.vgi`
+    * `KN000000_0_0.vgi`
     * `sgi000000.log`
-    * `UO000000_3_2.vgi` 
+    * `UO000000_0_0.vgi` 
     
     -prípadne aj `KN000000_0_0_I.vgi`
