@@ -9,8 +9,6 @@ _Dokumentácia k nástroju na konverziu a import grafických a popisných katast
 * [Vysvetlivky k popisným dátam KN](wiki/SPI)
 * [Ukončenie](wiki/Ukončenie) - vymazanie schémy
 
-<p style="text-align: center;"><a href="http://www.skgeodesy.sk/images/css/banner-01.png"><img class="aligncenter wp-image-765" src="http://www.skgeodesy.sk/images/css/banner-01.png" alt="x" width="170" /></a><em><p style="text-align: center;">www.skgeodesy.sk</p></em></p>
-
 Užitočné linky:
 
 * [Úrad](http://www.skgeodesy.sk/sk/) geodézie, kartografie a katastra SR
@@ -18,7 +16,9 @@ Užitočné linky:
 * [Usmernenie](http://www.skgeodesy.sk/files/slovensky/ugkk/kataster-nehnutelnosti/technicke-predpisy-ine-akty-riadenia/usm_ugkk-sr_13_2013.pdf) Úradu geodézie, kartografie a katastra Slovenskej republiky z 23. 04. 2013, ktorým sa ustanovuje používanie mapových značiek v mape katastra, v súbore prevzatých meraní a v operáte geometrického plánu (značkový kľúč)
 * [Automatizované poskytovanie informácií](http://www.skgeodesy.sk/files/slovensky/ugkk/kataster-nehnutelnosti/aktuality/berg_vasek_tlac.pdf) z katastrálneho operátu oprávneným vykonávať geodetické a kartografické činnosti a zabezpečenie rutinnej prevádzky informačných systémov rezortu na softvérovej úrovni
 
-Dáta z katastra pre konkrétne katastrálne územie:
+<p style="text-align: center;"><a href="http://www.skgeodesy.sk/images/css/banner-01.png"><img class="aligncenter wp-image-765" src="http://www.skgeodesy.sk/images/css/banner-01.png" alt="x" width="170" /></a><em><p style="text-align: center;">www.skgeodesy.sk</p></em></p>
+
+#### Dáta z katastra pre konkrétne katastrálne územie:
 
 * SPI000000
     * `BP000000.dbf`
