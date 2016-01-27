@@ -181,7 +181,7 @@
 
 ### Údajové tabuľky `DBF`
 
-Objekty, nehnuteľnosti:
+<sub>Objekty, nehnuteľnosti:</sub>
 
 * `PA000000.dbf` - popisné údaje o parcelách registra C
 * `EP000000.dbf` - popisné údaje o parcelách registra E
@@ -189,20 +189,20 @@ Objekty, nehnuteľnosti:
 * `CS000000.dbf` - popisné údaje o stavbách
 * `BP000000.dbf` - popisné údaje o bytoch a nebytových priestoroch
 
-Subjekty, účastníci právnych vzťahov:
+<sub>Subjekty, účastníci právnych vzťahov:</sub>
 
 * `VL000000.dbf` - údaje o vlastníkoch, správcoch, nájomcoch a iných oprávnených osobách z práv k nehnuteľnosti
 * `UZ000000.dbf` - údaje o užívateľoch, nájomcoch a iných oprávnených osobách - zrušené (1.1.2005)
 
-Právne vzťahy:
+<sub>Právne vzťahy:</sub>
 
 * `LV000000.dbf` - údaje o listoch vlastníctva (redundantné údaje)
 
-Právne listiny:
+<sub>Právne listiny:</sub>
 
 * `PV000000.dbf` - údaje o listinách
 
-História:
+<sub>História:</sub>
 
 * `ZZ000000.dbf` - záznamy zmien údajov SPI KN
 

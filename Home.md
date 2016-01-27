@@ -1,11 +1,15 @@
 _Dokumentácia k nástroju na konverziu a import grafických a popisných katastrálnych dát Slovenskej republiky do GIS_
 
+### OBSAH
+
 * [Nasadenie](wiki/Nasadenie) - postup pri nasadení, inštalácii nástroja
 * [Požiadavky](wiki/Vstupné-dáta) - požiadavky na uloženie vstupných dát
 * [Použitie](wiki/Použitie) - návod na použitie nástroja
 * [Vysvetlivky ku grafickým dátam KN](wiki/SGI)
 * [Vysvetlivky k popisným dátam KN](wiki/SPI)
 * [Ukončenie](wiki/Ukončenie) - vymazanie schémy
+
+<p style="text-align: center;"><a href="http://www.skgeodesy.sk/images/css/banner-01.png"><img class="aligncenter wp-image-765" src="http://www.skgeodesy.sk/images/css/banner-01.png" alt="x" width="100" /></a><em><p style="text-align: center;">www.skgeodesy.sk</p></em></p>
 
 Užitočné linky:
 
@@ -33,5 +37,3 @@ Dáta z katastra pre konkrétne katastrálne územie:
     * `UO000000_3_2.vgi` 
     
     -prípadne aj `KN000000_0_0_I.vgi`
-    
-<p style="text-align: center;"><a href="http://www.skgeodesy.sk/images/css/banner-01.png"><img class="aligncenter wp-image-765" src="http://www.skgeodesy.sk/images/css/banner-01.png" alt="x" width="300" height="300" /></a><em><p style="text-align: center;">www.skgeodesy.sk</p></em></p>
