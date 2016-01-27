@@ -1,28 +1,17 @@
-## Súbor popisných informácií SPI tvoria údaje o:
+## Súbor popisných informácií SPI KN 
+<sup>WISKN (VÚGK), súbory `DBF`</sup>
 
-* katastrálnych územiach
-* nehnuteľnostiach
-* pozemkoch
-* stavbách
-* rozostavaných stavbách
-* bytoch a nebytových priestoroch
-* rozostavaných bytoch a nebytových priestoroch
-* právach k nehnuteľnostiam
-* vlastníkoch a iných osobách oprávnených z práv k nehnuteľnostiam
-* zmenách v súbore popisných informácií
-*sídelných a nesídelných názvoch.
-
-Údaje sú usporiadané v 9 databázových súboroch (`*.dbf`):
-
-1. súbor parciel registra C - `pa000000.dbf`
-2. súbor parciel registra E - `ep000000.dbf`
-3. súbor stavieb - `cs000000.dbf`
-4. súbor bytových a nebytových priestorov - `bp000000.dbf`
-5. súbor vlastníkov - `vl000000.dbf`
-6. súbor užívateľov - `uz000000.dbf` (**!!!** zrušené ?)
-7. súbor právnych vzťahov - `pv000000.dbf`
-8. súbor listov vlastníctva - `lv000000.dbf`
-9. súbor pôvodných katastrálnych území - `pk000000.dbf`
+* údaje o katastrálnych územiach
+* údaje o nehnuteľnostiach
+* údaje o pozemkoch
+* údaje o stavbách
+* údaje o rozostavaných stavbách
+* údaje o bytoch a nebytových priestoroch
+* údaje o rozostavaných bytoch a nebytových priestoroch
+* údaje o právach k nehnuteľnostiam
+* údaje o vlastníkoch a iných osobách oprávnených z práv k nehnuteľnostiam
+* údaje o zmenách v súbore popisných informácií
+* údaje o sídelných a nesídelných názvoch.
 
 ## Štruktúra súborov SPI - obsah:
 
@@ -155,38 +144,82 @@
 -nutnou výberovou podmienkou je kód resp. názov katastrálneho územia, meno, priezvisko, prípadne rodné priezvisko alebo názov vlastníka nehnuteľnosti alebo inej oprávnenej osoby, dátum narodenia, rodné číslo alebo identifikačné číslo organizácie
 </sup>
 
-### KN
- * CDE - casti listu vlastnictva 
- * DNP - druh nebytoveho priestoru 
- * DON - druh ochrany nehnutelnosti 
- * DRP - druh pozemku 
- * DRF - druh poznamky
- * DRV - druh pravneho vztahu 
- * BNP - druh priestoru 
- * DRS - druh stavby 
- * PRP - prislusnost pozemku 
- * SNP - spolocne nehnutelnosti 
- * TUC - typ ucastnika 
- * TVL - typ vlastnika 
- * UMP - umiestnenie pozemku 
- * UMS - umiestnenie stavby 
- * PKK - sposob vyuzivania pozemku 
+### Registre WISKN (tabuľky)
 
-### Register katastralnych uzemi
- * CKU - cislo katastralneho uzemia 
- * NKU - nazov katastralneho uzemia 
- * COB - cislo obce
+* RKR - register krajov (8)
+    * CKR - číslo kraja 
+    * NKR - názov kraja    
+* ROK - register okresov (79)
+    * COK - číslo okresu 
+    * NOK - názov okresu 
+    * CKR - číslo kraja     
+* ROB - register obcí (2927)
+    * COB - číslo obce 
+    * NOB - názov obce 
+    * COK - číslo okresu 
+* RKU - register katastrálnych území (3559) 
+    * CKU - číslo katastrálneho územia 
+    * NKU - názov katastrálneho územia 
+    * COB - číslo obce
 
-### Register obci
- * COB - cislo obce 
- * NOB - nazov obce 
- * COK - cislo okresu 
+### Číselníky WISKN
 
-### Register okresov
- * COK - cislo okresu 
- * NOK - nazov okresu 
- * CKR - cislo kraja 
+* CDE - kódy časti listu vlastníctva
+* DON - kódy druhu chránenej nehnuteľnosti
+* DNP - kódy druhu nebytového priestoru
+* DPR - kódy druhu priestoru
+* DRP - kódy druhu pozemku
+* DRS - kódy druhu stavby
+* DRV - kódy druhu právneho vzťahu
+* IDU - kódy druhu identifikátora
+* PKK - kódy spôsobu využívania pozemku
+* SPN - kódy druhu spoločnej nehnuteľnosti
+* UMP - kódy umiestnenia pozemku
+* UMS - kódy umiestnenia stavby
+* TUC - kódy typu účastníka
+* TVL - kódy typu vlastníka
 
-### Register krajov
-* CKR - cislo kraja 
-* NKR - nazov kraja 
+### Údajové tabuľky `DBF`
+
+Objekty, nehnuteľnosti:
+
+* `PA000000.dbf` - popisné údaje o parcelách registra C
+* `EP000000.dbf` - popisné údaje o parcelách registra E
+* `PK000000.dbf` - pôvodné katastrálne územia
+* `CS000000.dbf` - popisné údaje o stavbách
+* `BP000000.dbf` - popisné údaje o bytoch a nebytových priestoroch
+
+Subjekty, účastníci právnych vzťahov:
+
+* `VL000000.dbf` - údaje o vlastníkoch, správcoch, nájomcoch a iných oprávnených osobách z práv k nehnuteľnosti
+* `UZ000000.dbf` - údaje o užívateľoch, nájomcoch a iných oprávnených osobách - zrušené (1.1.2005)
+
+Právne vzťahy:
+
+* `LV000000.dbf` - údaje o listoch vlastníctva (redundantné údaje)
+
+Právne listiny:
+
+* `PV000000.dbf` - údaje o listinách
+
+História:
+
+* `ZZ000000.dbf` - záznamy zmien údajov SPI KN
+
+### Register katastrálnych konaní WRKN (CGS)
+
+* V - údaje o konaní vo veci vkladu vlastníckeho práva alebo iného práva
+* Z - údaje o konaní vo veci záznamu
+* N - údaje o konaní vo veci nájmu
+* X - údaje o konaní o oprave chýb v katastrálnom operáte
+* Y - údaje o konaní o priestupkoch a o konaní o porušení poriadku na úseku GKK
+* H - údaje o zmene hraníc k. ú.
+* P - údaje na zápis poznámky
+* G1 - údaje o overovaní GP
+* G2 - údaje o overovaní geodetických činností na pozemkové úpravy
+* G4 - údaje o overovaní zriadenia a aktualizácie PGB
+* G5 - údaje o meraní alebo o digitalizácii a zobrazení predmetov, ktoré sa preberajú do základných štátnych mapových diel veľkej mierky, obsahuje údaje o overení ZPMZ
+* R - listiny, ktoré súvisia s nehnuteľnosťou alebo s vlastníkom, najmä listina o zmene druhu pozemku, o zmene trvalého pobytu, o zmene priezviska fyzickej osoby, o zmene názvu právnickej osoby, žiadosť o zlúčenie listov vlastníctva a o zápis GP 
+* O - námietky proti chybám v obnovenom katastrálnom operáte
+* C - údaje o konaní ROEP
+* UP - údaje o konaní o proteste prokurátora a upozornení prokurátora

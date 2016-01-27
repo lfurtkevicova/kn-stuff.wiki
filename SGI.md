@@ -1,5 +1,6 @@
-## Súbor geodetických informácií SGI tvoria:
-
+## Súbor geodetických informácií SGI KN 
+<sup>SKM (CGS), súbory `VYK` a `VGI` (Kokeš)</sup>
+     
 * katastrálne mapy
 * mapy určeného operátu
 * geometrické plány
