@@ -9,7 +9,7 @@ _Dokumentácia k nástroju na konverziu a import grafických a popisných katast
 * [Vysvetlivky k popisným dátam KN](wiki/SPI)
 * [Ukončenie](wiki/Ukončenie) - vymazanie schémy
 
-<p style="text-align: center;"><a href="http://www.skgeodesy.sk/images/css/banner-01.png"><img class="aligncenter wp-image-765" src="http://www.skgeodesy.sk/images/css/banner-01.png" alt="x" width="100" /></a><em><p style="text-align: center;">www.skgeodesy.sk</p></em></p>
+<p style="text-align: center;"><a href="http://www.skgeodesy.sk/images/css/banner-01.png"><img class="aligncenter wp-image-765" src="http://www.skgeodesy.sk/images/css/banner-01.png" alt="x" width="170" /></a><em><p style="text-align: center;">www.skgeodesy.sk</p></em></p>
 
 Užitočné linky:
 
