@@ -7,8 +7,8 @@ Postup pri vytváraní schémy s názvom napríklad *kataster* a pridanie dát z
 ```sh
 $ cd kataster-import
 $ kt-vytvor_db | psql kataster
-$ PGOPTIONS="-c search_path=kataster,public" psql kataster -f data/sql/popisne_udaje.sql 2>info_pu.log
-$ PGOPTIONS="-c search_path=kataster,public" psql kataster -f data/sql/graficke_udaje.sql 2>info_gu.log
+$ PGOPTIONS="-c search_path=kataster,public" psql kataster -f data/sql/popisne_udaje.sql 2>info_p.log
+$ PGOPTIONS="-c search_path=kataster,public" psql kataster -f data/sql/graficke_udaje.sql 2>info_g.log
 ```
 
 * testovanie importu z hľadiska vzájomného prepojenia grafických a popisných údajov pomocou SQL skriptu `katastertools/sql/test-import.sql`
@@ -93,9 +93,9 @@ Atribúty 19 tabuliek
 
 <sup> gid | o_id | ku | g_k | stav_k | subor | geom </sup> 
 
-**kn_lv**:
+**kn_lv**: (pridaný `slv` a `dst`)
 
-<sup> row_id | ku | clv | psv | rzs | kpv | rzp | pvz | pep | ppl | crc | naz_suboru</sup> 
+<sup>row_id | ku | clv | psv | rzs | kpv | rzp | pvz | pep | ppl | slv | dst | crc | naz_suboru</sup> 
 
 **kn_nj**:
 
@@ -126,9 +126,9 @@ Atribúty 19 tabuliek
 
 <sup> row_id | ku | cel | sip | sek | pks | pvz | rzp | kpv | ppe | ico | uzi | tid | naj | crc | naz_suboru</sup> 
 
-**kn_vl**:
+**kn_vl**: (pridané `psc`)
 
-<sup> row_id | ku | clv | pcs | cit | men | pvz | kpv | ico | sta | rci | stb | vla | tvl | tuc | dru | pri | mno | rod | tip | prv | mev | rov | tiz | ulc | cpo | mst | psc | dop | stt | tid | crc | naz_suboru</sup> 
+<sup>  row_id | ku | clv | pcs | cit | men | pvz | kpv | ico | pcz | sta | rci | stb | vla | tvl | tuc | dru | pri | mno | rod | tip | prv | mev | rov | tiz | ulc | cpo | mst | psc | dop | stt | tid | crc | naz_suboru </sup> 
 
 **kn_zappar**:
 
