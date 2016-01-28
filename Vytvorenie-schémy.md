@@ -62,7 +62,7 @@ $ psql kataster
 
 ```
 
-Atribúty: 
+Atribúty 19 tabuliek: 
 
 **kn_bp**:
 <sup> 
@@ -117,6 +117,11 @@ row_id | parckey | ku | cpa | vym | kvv | drp | don | pkk | mss | pec | cel | cl
 **kn_pk**:
 <sup> 
 row_id | ku | ump | cpk | npk | cpu | crc | naz_suboru
+</sup> 
+
+**kn_popis**:
+<sup> 
+ gid | o_id | ku | text | g_k | g_u | g_h | g_f | g_d | stav_k | subor | geom 
 </sup> 
 
 **kn_pv**:
