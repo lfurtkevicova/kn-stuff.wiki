@@ -153,5 +153,3 @@ gid | o_id | ku | g_s | g_u | g_m | stav_k | subor | geom
 <sup> 
 gid | o_id | ku | stav_k | subor | geom 
 </sup> 
-
-Pri pôvodnom importe (starý kataster-import) tabuľky **kn_vl**, **kn_uz**, **kn_nj**, **kn_lv** a **kn_bpej** prázdne 
