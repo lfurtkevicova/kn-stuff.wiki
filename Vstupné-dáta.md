@@ -1,6 +1,6 @@
 ## Uloženie vstupných dát
 
-Hlavný zdrojový adresár obsahuje
+Hlavný zdrojový adresár je adresár *data*, ktorý obsahuje
 
-* adresár `vgi`                    - grafické dáta KN
-* adresár `dbf`, `fpu` alebo `fpt` - popisné dáta KN
+* adresár `vgi` - grafické dáta KN (format of Slovak cadastral maps)
+* adresár `dbf` - popisné dáta KN (table and memo file structure)
