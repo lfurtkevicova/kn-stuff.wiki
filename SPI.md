@@ -21,7 +21,7 @@
 * kód a názov obce
 * kód a názov okresu
 * kód a názov kraja
-* výmeru katastrálneho územia
+* výmera katastrálneho územia
 * ďalšie identifikačné údaje
 
 <sup>
@@ -31,7 +31,7 @@
 *Údaje o pozemku evidovanom ako __parcela registra `C`__* 
 
 * parcelné číslo,
-* výmeru parcely,
+* výmera parcely,
 * kód druhu pozemku,
 * kód spôsobu využívania pozemku,
 * kód druhu chránenej nehnuteľnosti,
@@ -48,7 +48,7 @@
 *Údaje o pozemku evidovanom ako __parcela registra `E`__*
 
 * parcelné číslo,
-* výmeru parcely,
+* výmera parcely,
 * kód druhu pozemku,
 * kód právneho vzťahu,
 * kód umiestnenia pozemku,

@@ -14,7 +14,7 @@ $ source $HOME/venvs/kataster-import/bin/activate
 ```sh
 $ git clone https://github.com/imincik/kataster-import.git
 $ cd kataster-import
-$ python ./setup.py install
+$ sudo python ./setup.py install
 $ pip install -r requirements.txt
 ```
 
