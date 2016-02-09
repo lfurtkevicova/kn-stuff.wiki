@@ -1,6 +1,6 @@
 _Dokumentácia k nástroju na konverziu a import grafických a popisných katastrálnych dát Slovenskej republiky do GIS_
 
-<p style="text-align: center;"><a href="http://i.imgur.com/NWV7cQa.png"><img class="aligncenter wp-image-765" src="http://i.imgur.com/NWV7cQa.png" alt="y" width="700" /></a><em><p style="text-align: center;"></p></em></p>
+<p style="text-align: center;"><a href="http://i.imgur.com/Au0zGGe.png?1"><img class="aligncenter wp-image-765" src="http://i.imgur.com/Au0zGGe.png?1" alt="x" width="550" /></a></p>
 
 ### OBSAH
 
