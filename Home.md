@@ -1,5 +1,7 @@
 _Dokumentácia k nástroju na konverziu a import grafických a popisných katastrálnych dát Slovenskej republiky do GIS_
 
+![](https://drive.google.com/file/d/0B3sw59gYzT9tRVN1NkNJN2RqYTg/view?usp=sharing)
+
 ### OBSAH
 
 * [Nasadenie](wiki/Nasadenie) - postup pri nasadení, inštalácii nástroja
