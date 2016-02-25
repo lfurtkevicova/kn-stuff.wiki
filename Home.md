@@ -5,12 +5,10 @@ _Dokumentácia k nástroju na konverziu a import grafických a popisných katast
 ### OBSAH
 
 * [Nasadenie](wiki/Nasadenie) - postup pri nasadení, inštalácii nástroja
-* [Požiadavky](wiki/Vstupne-data) - požiadavky na uloženie vstupných dát
-* [Databáza](wiki/Databaza)
+* [Vstupné dáta](wiki/Vstupne-data) - požiadavky na uloženie vstupných dát
 * [Použitie](wiki/Pouzitie) - návod na použitie nástroja
 * [Vysvetlivky ku grafickým dátam KN](wiki/SGI)
 * [Vysvetlivky k popisným dátam KN](wiki/SPI)
-* [Ukončenie](wiki/Ukoncenie) - vymazanie schémy
 
 Užitočné linky:
 

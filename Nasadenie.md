@@ -1,5 +1,11 @@
 ## Nasadenie
 
+Stiahnutie zdrojového kódu nástroja 'kataster-import'
+
+```sh
+$ git clone https://github.com/imincik/kataster-import.git
+```
+
 ### Vytvorenie Python `venv` 
 
 *venv* - virtuálne prostredie v podobe fyzického adresára, ktorý obsahuje unix-ovú štruktúru s binárkami, atď.
@@ -12,7 +18,6 @@ $ source $HOME/venvs/kataster-import/bin/activate
 ### Inštalácia pomocou `setup.py`
 
 ```sh
-$ git clone https://github.com/imincik/kataster-import.git
 $ cd kataster-import
 $ sudo python ./setup.py install
 $ pip install -r requirements.txt
@@ -21,7 +26,6 @@ $ pip install -r requirements.txt
 * bez inštalácie
 
 ```sh
-$ git clone https://github.com/imincik/kataster-import.git
 $ cd kataster-import
 $ pip install -r requirements.txt
 $ source ./env-setup.sh
