@@ -6,4 +6,7 @@
 ### ToDo
 
 - naplniť tabuľky **kn_uz**, **kn_nj** a **kn_bpej**
+- ošetriť to, aby adresár so vstumnými dátami mohol obsahovať aj medzery
+- test LOG (formát)
+- proces vytvorenia rôznych schém, nie iba 'kataster'
 

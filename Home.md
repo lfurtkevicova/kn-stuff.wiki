@@ -1,15 +1,15 @@
 _Dokumentácia k nástroju na konverziu a import grafických a popisných katastrálnych dát Slovenskej republiky do GIS_
 
-<p style="text-align: center;"><a href="http://i.imgur.com/o97DlJf.png"><img class="aligncenter wp-image-765" src="http://i.imgur.com/o97DlJf.png" alt="x" width="550" /></a></p>
+<p style="text-align: center;"><a href="http://i.imgur.com/o97DlJf.png"><img class="aligncenter wp-image-765" src="http://i.imgur.com/o97DlJf.png" alt="x" width="700" /></a></p>
 
 ### OBSAH
 
 * [Nasadenie](wiki/Nasadenie) - postup pri nasadení, inštalácii nástroja
-* [Požiadavky](wiki/Vstupné-dáta) - požiadavky na uloženie vstupných dát
-* [Použitie](wiki/Použitie) - návod na použitie nástroja
+* [Požiadavky](wiki/Vstupne-data) - požiadavky na uloženie vstupných dát
+* [Použitie](wiki/Pouzitie) - návod na použitie nástroja
 * [Vysvetlivky ku grafickým dátam KN](wiki/SGI)
 * [Vysvetlivky k popisným dátam KN](wiki/SPI)
-* [Ukončenie](wiki/Ukončenie) - vymazanie schémy
+* [Ukončenie](wiki/Ukoncenie) - vymazanie schémy
 
 Užitočné linky:
 
