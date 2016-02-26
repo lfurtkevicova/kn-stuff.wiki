@@ -16,3 +16,7 @@ napríklad pre k.ú. *Stara Lubovna* bude názov adresára ako *StaraLubovna*
 <sup>
 **Poznámka**: ``<000000>`` predstavuje číslo konkrétneho katastrálneho územia
 </sup>
+
+<sup>
+Pokračovať na [Príklady v praxi](wiki/Pouzitie).
+</sup>

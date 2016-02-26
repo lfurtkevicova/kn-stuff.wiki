@@ -98,3 +98,7 @@ $ psql kataster
 drop schema kataster cascade;
 \q
 ```
+
+<sup>
+Pokračovať na [Príklad použitia v praxi](wiki/Priklad-v-praxi).
+</sup>
