@@ -18,5 +18,5 @@ napríklad pre k.ú. *Stara Lubovna* bude názov adresára ako *StaraLubovna*
 </sup>
 
 <sup>
-Pokračovať na [Príklady v praxi](Pouzitie).
+Pokračovať na [Použitie](Pouzitie).
 </sup>
