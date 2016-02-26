@@ -1,6 +1,8 @@
 _Dokumentácia k nástroju na konverziu a import grafických a popisných katastrálnych dát Slovenskej republiky do GIS_
 
-<p style="text-align: center;"><a href="http://i.imgur.com/o97DlJf.png"><img class="aligncenter wp-image-765" src="http://i.imgur.com/o97DlJf.png" alt="x" width="700" /></a></p>
+viď. [lfurtkevicova/kataster-import](https://github.com/lfurtkevicova/kataster-import)
+
+<p style="text-align: center;"><a href="http://i.imgur.com/JSjmtVm.png"><img class="aligncenter wp-image-765" src="http://i.imgur.com/JSjmtVm.png" alt="SKKN tool" width="700" /></a></p>
 
 ### OBSAH
 
