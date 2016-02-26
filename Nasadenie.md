@@ -31,6 +31,4 @@ $ pip install -r requirements.txt
 $ source ./env-setup.sh
 ```
 
-<sup>
 Pokračovať na [Vstupné dáta](wiki/Vstupne-data).
-</sup>
