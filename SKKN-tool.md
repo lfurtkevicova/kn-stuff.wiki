@@ -24,5 +24,5 @@ $ ln -s <'kataster-import' git repository> kataster-import
 ```
 
 Po spustení programu QGIS je zásuvný modul dostupný v *Plugins > Manage and install plugins*. Do lišty *Search* zadáme názov, zaškrtneme
-existujúci modul a potvrdíme tlačislom ``OK``. Od tejto chvíle je plugin dostupný z hlavnej lišty alebo z *Plugins* ako **SKKN toll**. 
+existujúci modul a potvrdíme tlačislom ``OK``. Od tejto chvíle je plugin dostupný z hlavnej lišty alebo z *Plugins* ako **SKKN tool**. 
 
