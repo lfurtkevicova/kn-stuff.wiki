@@ -3,6 +3,8 @@
 SKKN tool Plugin, resp. zásuvný modul pre QGIS umožňuje prácu s dátami slovenského katastra nehnuteľností. Ide o prvý prototyp pluginu.
 Pracuje s dátami výmenného formátu súborov geodetických informácií``*.vgi`` pre grafické dáta a s popisnými dátami vo formáte ``*.dbf`` alebo ``*.fpt``. Tieto dáta v prvom kroku konvertuje na **CAD** súbory ``*.dgn``, **Shapefile** súbory ``*.shp`` a **SQL** súbory ``*.sql`` a následne ich importuje do databázy PostgreSQL.
 
+![SKKN tool plugin](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/skkntool.png?raw=true)
+
 Zdrojový kód zásuvného modulu **SKKN tool** možno stiahnuť ako súčasť repozitára **kn-stuff** (dočasné riešenie).
 
 ```sh
