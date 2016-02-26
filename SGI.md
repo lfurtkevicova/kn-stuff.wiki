@@ -226,3 +226,11 @@ Iné:
 
 <sup>**jedinečný identifikátor parcely** - formát KKKKKKCCAAAAAPPPD;     
 KKKKKK je kód katastrálneho územia, CC je číslo pôvodného územia - u parciel registra C vždy `00`, AAAAA je kmeňové číslo parcely, BBB je podlomenie parcely, D je diel parcely; číslo s menším počtom cifier je zľava doplnené nulami</sup>
+
+### Dáta `VGI`
+
+<sub>Hranice:</sub>
+
+* `BJ000000.vgi` - hranice areálov bonitovaných pôdno-ekologických jednotiek
+* `KN000000.vgi` - hranice parciel registra CKN 
+* `UO000000.vgi` - hranice parciel registra EKN
