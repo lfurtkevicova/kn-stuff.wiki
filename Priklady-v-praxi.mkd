@@ -1,8 +1,12 @@
 ### Príklad použitia v praxi
 
-![Database Manager (plugin)](doc/screen/dbmanager0.png)
-![Database Manager (kladpar table)](doc/screen/dbmanager1.png)
-![Database Manager (kladpar preview)](doc/screen/dbmanage2.png)
-![Database Manager (vl table)](doc/screen/dbmanager3.png)
-![Database Manager (EKN info)](doc/screen/dbmanager4.png)
+![Database Manager (plugin)](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/dbmanager0.png?raw=true)
+
+![Database Manager (kladpar table)](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/dbmanager1.png?raw=true)
+
+![Database Manager (kladpar preview)](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/dbmanager2.png?raw=true)
+
+![Database Manager (vl table)](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/dbmanager3.png?raw=true)
+
+![Database Manager (EKN info)](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/dbmanager4.png?raw=true)
 
