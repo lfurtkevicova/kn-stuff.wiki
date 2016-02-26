@@ -1,0 +1,8 @@
+### Príklad použitia v praxi
+
+![Database Manager (plugin)](doc/screen/dbmanager0.png)
+![Database Manager (kladpar table)](doc/screen/dbmanager1.png)
+![Database Manager (kladpar preview)](doc/screen/dbmanage2.png)
+![Database Manager (vl table)](doc/screen/dbmanager3.png)
+![Database Manager (EKN info)](doc/screen/dbmanager4.png)
+
