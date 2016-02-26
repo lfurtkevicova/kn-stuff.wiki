@@ -11,14 +11,11 @@
 - *kn_pk* - doplniť **npk, cpu, crc, subor**
 - *kn_pv* - doplniť **idu,crc,subor**
 - *kn_vl* - doplniť **tid,crc,subor**
-
 - ošetriť to, aby adresár so vstupnými dátami mohol obsahovať aj medzery
 - test LOG (formát)
 - proces vytvorenia rôznych schém, nie iba 'kataster'
-- dokončiť 'stuff' ohľadom FPU; pri novej štruktúre vstupných adresárov, t.j. SPI* a VGI*; 
-  ak SPI obsahuje *.fpt, použi *.fpt, inak použi *.dbf
-- zmeniť screenshot
-- ?umožniť aj zip files?
-- 'subor' v tabuľkách SPI
+- dokončiť veci ohľadom FPT; pri novej štruktúre vstupných adresárov, t.j. SPI* a VGI* - ak SPI obsahuje *.fpt, použi *.fpt, inak použi *.dbf
+(to FPT mi nie je úplne jasné) 
+
 
 
