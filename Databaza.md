@@ -22,3 +22,6 @@ CREATE EXTENSION postgis_topology;
 $ wget http://epsg.io/5514.sql
 $ psql -f 5514.sql kataster
 ```
+<sup>
+Pokračovať na [Zásuvný modul SKKN tool](SKKN-tool).
+</sup>

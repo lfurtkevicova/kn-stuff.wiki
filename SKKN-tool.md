@@ -29,5 +29,5 @@ Po spustení programu QGIS je zásuvný modul dostupný v *Plugins > Manage and 
 existujúci modul a potvrdíme tlačislom ``OK``. Od tejto chvíle je plugin dostupný z hlavnej lišty alebo z *Plugins* ako **SKKN tool**. 
 
 <sup>
-Pokračovať na [Príklad použitia v praxi](wiki/Priklady-v-praxi).
+Pokračovať na [Príklad použitia v praxi](Priklady-v-praxi).
 </sup>

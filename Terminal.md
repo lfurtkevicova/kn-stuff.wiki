@@ -100,5 +100,5 @@ drop schema kataster cascade;
 ```
 
 <sup>
-Pokračovať na [Príklad použitia v praxi](wiki/Priklad-v-praxi).
+Pokračovať na [Príklad použitia v praxi](Priklad-v-praxi).
 </sup>
