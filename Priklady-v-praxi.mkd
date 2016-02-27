@@ -1,4 +1,4 @@
-### Príklad použitia v praxi
+### Využitie zásuvného modulu DB Manager
 
 ![Database Manager (plugin)](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/dbmanager0.png?raw=true)
 
@@ -10,3 +10,68 @@
 
 ![Database Manager (EKN info)](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/dbmanager4.png?raw=true)
 
+
+## Príklad z praxe 
+
+V záujmovej oblasti je potrebné umiestniť vodovodné potrubie (alebo podobný stavebný objekt). Architekt musí do projektu zakresliť kadiaľ bude potrubie vedené. Aby sa vyhol zdĺhavým procesom, ktoré predstavujú konzultácie s každým vlastníkom, chce potrubie umiestniť tak, aby prechádzalo cez parcely čo najmenšieho počtu vlastníkov. Taktiež bude potrebovať všetky informácie o vlastníkoch (kontakt, číslo listu vlastníctva, atď.). K dispozícii má grafické a popisné dáta katastra nehnuteľnosti v štandardnej forme ``SPI00000.zip`` (popisné dáta s [DBF](https://github.com/lfurtkevicova/kn-stuff/wiki/SPI#%C3%9Adajov%C3%A9-tabu%C4%BEky-dbf) súbormi) a ``VGI00000.zip`` (grafické dáta s [VGI](https://github.com/lfurtkevicova/kn-stuff/wiki/SGI#d%C3%A1ta-vgi)).
+
+<sub>**Poznámka**: Pre názornosť bude vodovodné potrubie v tomto prípade predstavovať len jednoduchá línia.</sub>
+
+![SKKN tool (vodovodné potrubie)](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/skkn_potrubie.png?raw=true)
+
+### Spojenie tabuliek pomocou JOIN
+1. pridáme vrstvy ``kn_kladpar``, `kn_pa` a `kn_vl`
+2. v Properties vrstvy ``kn_kladpar`` nastavíme ``Joins`` tak, že 
+    - *Join layer* = `kn_pa`
+    - *Join field* = `parckey` 
+    - *Target field* = `parckey`
+    - *Prefix* = `pa_`
+    - *Joined fields* = `all`
+3. v Properties vrstvy ``kn_kladpar`` nastavíme ``Joins`` tak, že
+    - *Join layer* = `kn_vl`
+    - *Join field* = `clv` 
+    - *Target field* = `pa_clv`
+    - *Prefix* = `vl_`
+    - *Joined fields* = `all` 
+    
+![SKKN tool (join)](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/skkn_join.png?raw=true)
+
+4. s vrstvou ``kn_kladpar`` môžeme ďalej ľubovoľne pracovať, pričom využijeme niektoré z jej atribútov
+
+![SKKN tool (atribúty)](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/skkn_attributes.png?raw=true) 
+
+#### Výber všetkých parciel, cez ktoré bude prechádzať plánované potrubie 
+   
+![SKKN tool (výber na základe polohy)](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/skkn_select.png?raw=true)
+
+#### Zobrazenie informácií o parcelách registra CKN
+
+Výber môže obsahovať napríklad kód katastrálneho územia, číslo parcely, dátum aktuálnosti údajov, číslo listu vlastníctva, meno, priezvisko, adresu, rodné priezvisko, titul vlastníka, a iné.
+
+![SKKN tool (výsledok - parcely CKN)](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/skkn_vyber_kn.png?raw=true)
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
