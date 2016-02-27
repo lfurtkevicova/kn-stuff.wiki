@@ -1,6 +1,10 @@
 ### Využitie zásuvného modulu DB Manager
 
+Po importe dát do schémy s názvom ``kataster``, môžeme s dátami pracovať pomocou zásuvného modulu **DB Manager**.
+
 ![Database Manager (plugin)](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/dbmanager0.png?raw=true)
+
+Tento QGIS plugin umožňuje prezerať informácie o každej schéme, napríklad kto je vlastníkom schémy, aké sú práva, obmedzenia, indexy, privilégia, ďalej prezentuje všeobecné informácie o každej tabuľke, ich obsah, náhľad na dáta s geometriou. 
 
 ![Database Manager (kladpar table)](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/dbmanager1.png?raw=true)
 
@@ -10,12 +14,18 @@
 
 ![Database Manager (EKN info)](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/dbmanager4.png?raw=true)
 
+Pravým tlačidlom myši na názov schémy v ľavom paneli je možné schému premenovať či vymazať.
 
-## Príklad z praxe 
+<sub>**Poznámka**: V súčasnosti je zásuvný modul urobený tak, že dáta sú importované vždy do schémy s názvom *kataster*. Ak schéma existuje, jej obsah je prepísaný. Na tomto mieste je preto možné schému premenovať, čím o dáta neprídeme. Toto malé obmedzenie sa plánuje v budúcnosti odstrániť. </sub>
+
+## ISSUES z praxe 
+
+### a) POTRUBIE
 
 V záujmovej oblasti je potrebné umiestniť vodovodné potrubie (alebo podobný stavebný objekt). Architekt musí do projektu zakresliť kadiaľ bude potrubie vedené. Aby sa vyhol zdĺhavým procesom, ktoré predstavujú konzultácie s každým vlastníkom, chce potrubie umiestniť tak, aby prechádzalo cez parcely čo najmenšieho počtu vlastníkov. Taktiež bude potrebovať všetky informácie o vlastníkoch (kontakt, číslo listu vlastníctva, atď.). K dispozícii má grafické a popisné dáta katastra nehnuteľnosti v štandardnej forme ``SPI00000.zip`` (popisné dáta s [DBF](https://github.com/lfurtkevicova/kn-stuff/wiki/SPI#%C3%9Adajov%C3%A9-tabu%C4%BEky-dbf) súbormi) a ``VGI00000.zip`` (grafické dáta s [VGI](https://github.com/lfurtkevicova/kn-stuff/wiki/SGI#d%C3%A1ta-vgi)).
 
-<sub>**Poznámka**: Pre názornosť bude vodovodné potrubie v tomto prípade predstavovať len jednoduchá línia.</sub>
+
+<sub>**Poznámka**: Pre názornosť bude vodovodné potrubie v tomto prípade predstavovať len jednoduchá línia. Do prostredia QGIS môže byť vrstva importovaná ako ``*.dxf`` súbor.</sub>
 
 ![SKKN tool (vodovodné potrubie)](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/skkn_potrubie.png?raw=true)
 
@@ -44,12 +54,36 @@ V záujmovej oblasti je potrebné umiestniť vodovodné potrubie (alebo podobný
    
 ![SKKN tool (výber na základe polohy)](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/skkn_select.png?raw=true)
 
+![SKKN tool (výber - parcely registra CKN v mape)](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/skkn_vyber_kn_map.png?raw=true)
+
 #### Zobrazenie informácií o parcelách registra CKN
 
 Výber môže obsahovať napríklad kód katastrálneho územia, číslo parcely, dátum aktuálnosti údajov, číslo listu vlastníctva, meno, priezvisko, adresu, rodné priezvisko, titul vlastníka, a iné.
 
-![SKKN tool (výsledok - parcely CKN)](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/skkn_vyber_kn.png?raw=true)
-  
+![SKKN tool (výsledok - parcely registra CKN v atribútovej tabuľke)](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/skkn_vyber_kn.png?raw=true)
+
+Líniu, ktorá predstavuje potrubie môžeme v prostredí QGIS editovať, resp. prekresliť podľa požiadaviek. Nakoniec ju exportujeme ako ``*.dxf`` a opäť implementovať do výkresu architekta.
+
+Takýmto spôsobom môžeme namiesto **46** vlastníkov kontaktovať napríklad len **9**.
+
+![SKKN tool (editácia potrubia)](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/skkn_potrubie_edit.png?raw=true)
+
+![SKKN tool (výsledok - parcely registra CKN v atribútovej tabuľke)](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/skkn_vyber_kn_efektivne.png?raw=true)
+
+### b) VLASTNÍCI A LISTY VLASTNÍCTVA
+
+V niektorých prípadoch môže byť užitočné graficky znázorniť vlastnícke vzťahy v podobe vlastníkov alebo listov vlastníctva. 
+
+![SKKN tool (prehľad vlastníkov)](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/skkn_potrubie_vlastnici.png?raw=true)
+
+Znázornenie spolu s číslami listov vlastníctva, na ktorej je tá ktorá parcela zapísaná je na obrázku nižšie.
+
+![SKKN tool (výsledok - parcely registra CKN v atribútovej tabuľke)](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/skkn_potrubie_lv.png?raw=true)
+
+
+### c) Zaznamenanie ďalších údajov, správa tabuliek
+
+ToDo ...
   
   
   
