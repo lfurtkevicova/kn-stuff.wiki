@@ -80,10 +80,26 @@ Znázornenie spolu s číslami listov vlastníctva, na ktorej je tá ktorá parc
 
 ![SKKN tool (výsledok - parcely registra CKN v atribútovej tabuľke)](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/skkn_potrubie_lv.png?raw=true)
 
-
 ### c) Zaznamenanie ďalších údajov, správa tabuliek
 
-ToDo ...
+Tabuľky schémy `kn_pa` a `kn_lv` sú k vrstve `kn_kladpar` stále pripojené. Kvôli prehľadnosti je lepšie niektoré (pre nás) nepotrebné atribúty vymazať, prípadne atribúty premenovať. Informácie, ktoré potrebujeme z tabuliek `kn_pa` a `kn_lv` prekopírujeme k atribútom tabuľky `kn_kladpar`. Následne ich odpojíme. Výslednú vrstvu exportujeme napríklad ako ``*.sqlite``. 
+
+Povedzme, že z atribútov tabulky `kn_kladpar` a pripojenými `kn_pa` a `kn_lv` budeme potrebovať iba ``ku`` (kód katastrálneho územia), parcela (kmeňové číslo, poddelenie, diel parcely), ``stav-k`` (aktuálnosť údajov), ``pa_drp`` (kód druhu pozemku), ``pa_pec`` (súpisné číslo), ``pa_pkk`` (kód spôsobu využívania nehnuteľnosti), ``pa_vym`` (výmera parcely v m2), ``pa_clv`` (číslo listu vlastníctva), ``pa_clm`` (číslo listu mapy), ``vl_vla`` (meno, resp. názov a adresa vlastníka), ``vl_pcs`` (poradové číslo spoluvlastníka), ``vl_cit`` a ``vl_men`` (čitateľ a menovateľ zlomku spoluvlastníckeho podielu).
+
+Nebudeme upravovať pôvodnú vrstvu ``kn_kladpar``, najprv vytvoríme jej kópiu (`Save as ...`) a následne použijeme mapový kalkulátor. Vytvoríme stĺpce ``drp, pec, pkk, vym, clv, clm, vla, pcs, cit`` a ``men``, pričom nepotrebné atribúty vymažeme.
+
+![SKKN tool (kalkulátor - tvorba nových stĺpcov)](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/skkn_calc_drp.png?raw=true)
+
+![SKKN tool (mazanie stĺpcov)](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/skkn_delete_attributes.png?raw=true)
+
+Obdobne môžeme vyhľadávať, pridávať ďalšie stĺpce, napĺňať ich informáciami a následne zobrazovať v mape (založené zmluvy, štádium riešenia, cena pozemku, atď.). 
+
+![SKKN tool (select)](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/skkn_calc_vyber.png?raw=true)
+
+Pri grafických výstupoch je dobré držať sa farebných pravidiel.
+
+![Farby vrstiev](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/grafika.png?raw=true)
+
   
   
   
