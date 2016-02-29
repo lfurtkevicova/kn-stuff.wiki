@@ -29,7 +29,7 @@ V záujmovej oblasti je potrebné umiestniť vodovodné potrubie (alebo podobný
 
 ![SKKN tool (vodovodné potrubie)](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/skkn_potrubie.png?raw=true)
 
-### Spojenie tabuliek pomocou JOIN
+#### Spojenie tabuliek pomocou JOIN
 1. pridáme vrstvy ``kn_kladpar``, `kn_pa` a `kn_vl`
 2. v Properties vrstvy ``kn_kladpar`` nastavíme ``Joins`` tak, že 
     - *Join layer* = `kn_pa`
