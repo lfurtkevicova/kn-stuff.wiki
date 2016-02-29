@@ -100,9 +100,11 @@ Pri grafických výstupoch je dobré držať sa farebných pravidiel.
 
 ![Farby vrstiev](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/grafika.png?raw=true)
 
+Použitím GIS.lab Web môže výsledok vyzerať nasledovne
+
+![Farby vrstiev](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/gislabweb.png?raw=true)
   
-  
-  
+
   
   
   
