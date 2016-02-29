@@ -1,6 +1,6 @@
 _Dokumentácia k nástroju na konverziu a import grafických a popisných katastrálnych dát Slovenskej republiky do GIS_
 
-viď. [lfurtkevicova/kataster-import](https://github.com/lfurtkevicova/kataster-import)
+_viď. [lfurtkevicova/kataster-import](https://github.com/lfurtkevicova/kataster-import)_
 
 <p style="text-align: center;"><a href="http://i.imgur.com/JSjmtVm.png"><img class="aligncenter wp-image-765" src="http://i.imgur.com/JSjmtVm.png" alt="SKKN tool" width="700" /></a></p>
 
@@ -11,6 +11,7 @@ viď. [lfurtkevicova/kataster-import](https://github.com/lfurtkevicova/kataster-
 * [Použitie](wiki/Pouzitie) - návod na použitie nástroja
 * [Vysvetlivky ku grafickým dátam KN](wiki/SGI)
 * [Vysvetlivky k popisným dátam KN](wiki/SPI)
+* [Príklady v praxi](wiki/Priklady-v-praxi)
 
 Užitočné linky:
 

@@ -50,7 +50,7 @@ Následne je možné dáta importovať do schémy `kataster`, ktorá je súčas�
 
 Novú schému s názvom `kataster` premenujeme napríklad so zásuvným modulom *DB Manager*. Pri ďalšom použití luginu SKKN tool sú všetky schémy viditeľné v ComboBox-e schém.
 
-![SKKN tool plugin - schemas](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/plugin_4.png?raw=true)   
+![SKKN tool plugin - schemas](https://github.com/lfurtkevicova/kn-stuff/blob/master/doc/screen/plugin_5.png?raw=true)   
 
 <sup>
 Pokračovať na [Príklad použitia v praxi](Priklady-v-praxi).
