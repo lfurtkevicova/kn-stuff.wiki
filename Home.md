@@ -1,6 +1,12 @@
 _Dokumentácia k nástroju na konverziu a import grafických a popisných katastrálnych dát Slovenskej republiky do GIS_
 
-_viď. [lfurtkevicova/kataster-import](https://github.com/lfurtkevicova/kataster-import)_
+_viď. [lfurtkevicova/kataster-import](https://github.com/lfurtkevicova/kataster-import) a [SKKN tool ako nový zásuvný modul v QGIS](https://github.com/lfurtkevicova/kn-stuff/wiki/SKKN-tool)_
+
+#### English short description
+
+This tool helps users to use Slovak land registry data (cadastral data) in exchange formats created by The Geodesy, Cartography and Cadastre Authority of Slovak republic, in QGIS. Exchange formats ``*.vgi`` and ``*.dbf`` are firstly converted to **CAD** files ``*.dgn``, **Shapefile** files ``*.shp`` and **SQL** files ``*.sql`` and then they are imported to PostgreSQL database.Plugin is based on shell tool created by Marcel Dancak, Peter Hyben and Ivan Mincik, see [original repository](https://github.com/imincik/kataster-import). It is only useful and dedicated for processing in Slovak republic for people having access to Cadastre data. There is no reason to use it for other purposes.
+
+_see [lfurtkevicova/kataster-import](https://github.com/lfurtkevicova/kataster-import) and [SKKN tool as new QGIS plugin](https://github.com/lfurtkevicova/kn-stuff/wiki/SKKN-tool)_
 
 <p style="text-align: center;"><a href="http://i.imgur.com/JSjmtVm.png"><img class="aligncenter wp-image-765" src="http://i.imgur.com/JSjmtVm.png" alt="SKKN tool" width="700" /></a></p>
 
