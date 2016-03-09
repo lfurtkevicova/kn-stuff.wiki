@@ -22,6 +22,7 @@ Užitočné linky:
 * [Usmernenie](http://www.skgeodesy.sk/files/slovensky/ugkk/kataster-nehnutelnosti/technicke-predpisy-ine-akty-riadenia/usm_ugkk-sr_13_2013.pdf) Úradu geodézie, kartografie a katastra Slovenskej republiky z 23. 04. 2013, ktorým sa ustanovuje používanie mapových značiek v mape katastra, v súbore prevzatých meraní a v operáte geometrického plánu (značkový kľúč)
 * [Automatizované poskytovanie informácií](http://www.skgeodesy.sk/files/slovensky/ugkk/kataster-nehnutelnosti/aktuality/berg_vasek_tlac.pdf) z katastrálneho operátu oprávneným vykonávať geodetické a kartografické činnosti a zabezpečenie rutinnej prevádzky informačných systémov rezortu na softvérovej úrovni
 * [Smernica](http://svf.uniza.sk/kgd/materialy/KN2/S74.20.73.84.00.pdf) na prevádkovanie automatizovaného infrmačného systému geodézie, kartografie a katastra z 22. novembra 1999, rep. S 74.20.73.84.00 Úradu geodézie, kartografie a katastra Slovenskej republiky
+* [Spracovanie dát slovenského katastra](http://gis.vsb.cz/GISacek/GISacek_2011/papers/kisztner.pdf) pre webgistechnológie a ich implementácia 
 
 #### Dáta z katastra pre konkrétne katastrálne územie (príklad):
 
